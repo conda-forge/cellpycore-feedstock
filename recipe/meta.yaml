@@ -1,5 +1,5 @@
 {% set name = "cellpycore" %}
-{% set version = "0.2.6" %}
+{% set version = "0.2.7" %}
 {% set python_min = "3.13" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/cellpycore-{{ version }}.tar.gz
-  sha256: e447cd8d7c0fb3ecff2a8220598c401bc472bb2c58f11962736dc48a6e66c33d
+  sha256: 42e2a8ab070bdad75568a42e979ed830576c8508f84fc151e25b03ec2e26714a
 
 build:
   number: 0
